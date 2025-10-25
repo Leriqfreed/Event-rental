@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1> De Quench Event Rentals</h1>
+        <nav>
+            <ul>
+                <li><a href="#services"> Services</a></li>
+                <li> <a href="#about"> About</a></li>
+                <li> <a href="#contact"> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2> Make Your Events Memorable</h2>
+        <p> From tents to chairs - we`ve got everything you need for a perfect event !</p>
+        <button>
+        onclick= "scrollToServices()"> Explore Services
+        </button>
+    </section>
+
+    <section id="services">
+        <h2>Our Rentals</h2>
+        <div class="services-container">
+         <div class="service-card">
+            <img src="images/banquet chairs.jpg" alt="Chairs" style="width: 500px; height: 200px;">
+            <img src="images/chairs 2.jpg" alt="Chairs" style="width: 500px; height: 200px;">
+            <img src="images/plastic r0und 3.jpg" alt="Chairs" style="width: 500px; height: 300px;">
+            <img src="images/banquet chairs.jpg" alt="Chairs" style="width: 500px; height: 300px;">
+            <img src="images/tables 1.jpg" alt="Chairs" style="width: 500px; height: 300px;">
+            <img src="images/tables.jpg" alt="Chairs" style="width: 500px; height: 300px;">
+            <h3> Chairs & Tables</h3>
+            <p>Elegant and comfortable chairs for weddings , parties, and more.</p>
+         </div>
+
+         <div class="service-card">
+            <img src="tents.jpg/canopy 2.jpg" alt=" Tents" style="width: 500px; height: 300px;">
+                <img src="tents.jpg/canopy1.jpeg" alt=" Tents" style="width: 500px; height: 300px;">
+                    <img src="tents.jpg/tent1.jpg" alt=" Tents" style="width: 500px; height: 300px;">
+                        <img src="tents.jpg/tent2.jpg" alt=" Tents" style="width: 500px; height: 300px;">
+                            <img src="tents.jpg/tent3.jpg" alt=" Tents" style="width: 500px; height: 300px;">
+            <h3> Tents & Canopies</h3>
+            <p>Spacious and durable tents to give your guests a cool shade.</p>
+         </div>
+
+         <div class="service-card">
+            <img src="decor.jpg/decor 1.jpeg" alt="Decorations" style="width: 500px; height: 300px;">
+             <img src="decor.jpg/decor2.jpg" alt="Decorations" style="width: 500px; height: 300px;">
+              <img src="decor.jpg/decor4.jpg" alt="Decorations" style="width: 500px; height: 500px;">
+               <img src="decor.jpg/event-decor-5.jpg" alt="Decorations" style="width: 500px; height: 500px;">
+            <h3> Decorations</h3>
+            <p> Beautiful event decor customised to your taste and theme.</p>
+         </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+          <p> We bring your event dreams to life . At De Quench Rentals, we provide quality event materials and setup services for weddings, birthdays, corporate events, and more./p>
+    </section>
+    <section id="contact">
+        <form id="contactForm">
+            <input type="text" id="Name" placeholder="Your Name" required>
+             <input type="text" id="email" placeholder="Your Email" required>
+             <textarea  id=" message" placeholder="Your Message" required></textarea>
+             <button type="submit"> Send Message </button>
+                 <p id="feedback"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p> &copy; 2025 De Quench Event Rentals | Designed by Freedom Opara</p>
+    </footer>
+<script src="js/app.js"></script>   
+</body>
+</html>
